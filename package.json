@@ -1,0 +1,18 @@
+{
+    "name": "railway-demo",
+    "version": "1.0.0",
+    "description": "A minimal Express API for illustrating a Railway deploy",
+    "main": "index.js",
+    "scripts": {
+          "start": "node index.js"
+    },
+    "engines": {
+          "node": ">=18"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+          "express": "^5.2.1"
+    }
+}
